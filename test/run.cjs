@@ -1,0 +1,13 @@
+const ts = require("typescript");
+const fs = require("node:fs");
+require.extensions[".ts"] = (module, filename) => {
+  const compiled = ts.transpileModule(fs.readFileSync(filename, "utf8"), {
+    compilerOptions: {
+      module: ts.ModuleKind.CommonJS,
+      target: ts.ScriptTarget.ES2020,
+    },
+  });
+  module._compile(compiled.outputText, filename);
+};
+require("./test_countdown.ts");
+require("./regressions.ts");
