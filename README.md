@@ -6,9 +6,23 @@ Keep your next exam in view with a compact desktop widget. Expand it to manage y
 
 [Download for Windows](https://github.com/borno18/ExamDock/releases/latest) · [Report an issue](https://github.com/borno18/ExamDock/issues)
 
-## Preview
+## Screenshots
 
-![ExamDock’s expanded schedule and compact countdown widget, shown with fictional courses](docs/examdock-preview.png)
+ExamDock’s countdown, schedule, and editor, shown with a sample exam schedule.
+
+<p><strong>Compact countdown widget</strong></p>
+<p><img src="docs/examdock-widget.png" alt="Compact widget counting down to General Chemistry" width="320"></p>
+
+<table>
+  <tr>
+    <th scope="col">Exam dashboard</th>
+    <th scope="col">Exam editor in Daylight theme</th>
+  </tr>
+  <tr>
+    <td><img src="docs/examdock-dashboard.png" alt="Dashboard showing the next exam, completion progress, and three scheduled exams" width="360"></td>
+    <td><img src="docs/examdock-exam-editor.png" alt="Applied Statistics exam editor with date, time, and course color controls" width="360"></td>
+  </tr>
+</table>
 
 ## Download and get started
 
